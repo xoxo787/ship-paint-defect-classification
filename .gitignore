@@ -1,0 +1,64 @@
+# ==============================================================================
+# Git Ignore Rules for Ship Paint Defect Classification Project
+# ==============================================================================
+
+# --- Python & Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Jupyter Notebook Checkpoints ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# --- Large Model Checkpoints & Weights (> 100MB limit) ---
+# Checkpoints are managed via Git LFS or external artifact storage
+models/*.pt
+models/*.pth
+models/*.bin
+models/*.onnx
+models/*.ckpt
+models/*.safetensors
+models/*.npy
+*.pt
+*.pth
+*.npy
+!models/README.md
+
+# --- Raw & Processed Datasets (High-resolution images) ---
+data/raw/
+data/processed/
+data/interim/
+data/TS_*/
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+data/*.zip
+data/*.tar*
+!data/README.md
+
+# --- Logs, Caches & Temporary Files ---
+*.log
+logs/*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- OS & Editor Specific Files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

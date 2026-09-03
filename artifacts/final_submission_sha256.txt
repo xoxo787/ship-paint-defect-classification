@@ -1,0 +1,62 @@
+================================================================================
+OFFICIAL CHAMPION SUBMISSION PROVENANCE & VALIDATION
+================================================================================
+
+[Champion Strategy]
+- Experiment ID    : EXP_PREPROC_V1 (P3_light640)
+- Architecture     : ConvNeXt-Small (convnext_small.fb_in22k_ft_in1k_384)
+- Input Resolution : 640 x 640 (LongestMaxSize + cv2.BORDER_REFLECT)
+- Augmentation     : Light Augmentation (HorizontalFlip + Mild Brightness/Contrast)
+- Ensemble Policy  : Stratified 5-Fold Soft Probability Voting (TTA-Free)
+- Loss Function    : SmoothFocalLoss (gamma=1.5, smoothing=0.05)
+
+[Scores]
+- Elice Public Macro F1 : 0.994299032784622 (Platform Highest Record)
+- Local 5-Fold OOF F1   : 0.994753
+- Local 5-Fold Accuracy : 0.995000 (1194 / 1200 correct)
+- Scratch <-> Peel Err  : 3 samples (Reduced from 5 in P2_512)
+- Test Inference Latency: 2.918 seconds (1,000 images)
+
+[Official Submission Artifact Verification]
+- Target Filename  : submission.csv
+- Total Rows       : 1,000
+- Null / Missing   : 0
+- Submission SHA256: b778a86b529c90c4b70671f308378086dcd37a1dce59f2b38a55262eeb150640
+- Previous SHA256  : f86fac6b5c32199aeae7efeafdd72b239c132b646dbab5e457a197178440f556 (Hybrid baseline)
+
+[Class Prediction Distribution (1,000 test samples)]
+--------------------------------------------------
+Class              Count       Ratio
+--------------------------------------------------
+스크래치           357         35.7%
+도막떨어짐         315         31.5%
+양품               161         16.1%
+부풀음              88          8.8%
+이물질포함          79          7.9%
+--------------------------------------------------
+Total             1,000        100.0%
+
+[19 Changed Predictions vs Previous Hybrid Submission]
+00082.jpg : 스크래치 -> 도막떨어짐
+00163.jpg : 스크래치 -> 도막떨어짐
+00204.jpg : 도막떨어짐 -> 스크래치
+00280.jpg : 도막떨어짐 -> 스크래치
+00345.jpg : 스크래치 -> 도막떨어짐
+00369.jpg : 도막떨어짐 -> 스크래치
+00379.jpg : 도막떨어짐 -> 스크래치
+00496.jpg : 스크래치 -> 도막떨어짐
+00524.jpg : 부풀음 -> 도막떨어짐
+00529.jpg : 부풀음 -> 스크래치
+00613.jpg : 도막떨어짐 -> 스크래치
+00621.jpg : 스크래치 -> 도막떨어짐
+00687.jpg : 스크래치 -> 도막떨어짐
+00708.jpg : 도막떨어짐 -> 스크래치
+00763.jpg : 스크래치 -> 도막떨어짐
+00764.jpg : 도막떨어짐 -> 스크래치
+00769.jpg : 이물질포함 -> 양품
+00846.jpg : 도막떨어짐 -> 스크래치
+00990.jpg : 도막떨어짐 -> 스크래치
+
+================================================================================
+Generated for Repository Artifact Provenance & Audit Trail
+================================================================================
