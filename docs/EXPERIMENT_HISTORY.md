@@ -30,7 +30,7 @@
 | **EXP-06** | ConvNeXt-Small | 384 | Precision Weighted TTA ($w=0.6, 0.3, 0.05, 0.05$) | $T=0.85$ Soft-Voting Ensemble | 0.9940 | **0.990877** | **드디어 0.99 벽 돌파 (99.09%)!** 현재 공식 챔피언 베이스라인 |
 | **EXP-07** | ConvNeXt-Small | 384 | OOF TTA Grid Search (6개 조합) | Data-driven Best TTA Auto-Selection | - | 건너뜀 | `code_TTA_ablation_modified.ipynb` (보존 완료, TTA 한계 확인) |
 | **EXP-08** | ConvNeXt + DeiT-III | 384 | CNN + ViT Global Blending | OOF Original-only $w=0.6:0.4$ | 0.9940 | **0.989738** | 전수 블렌딩으로 5개 경계 샘플 중 1장 오답 전이 발생 (CCTV 분석 완료) |
-| **EXP-09** | **ConvNeXt-Small (P3_light640)** | **640** | **Light Augmentation + 640 Native** | **Stratified 5-Fold, TTA-free (OOF/Test 일치)** | **0.994753** (Acc 99.5%) | **0.994299** 🎉 | `ANTIGRAVITY_FINAL_HANDOFF` - **역대 최고 기록 달성 (99.43%)!** 스크래치↔도막 혼동 오류 단 3개로 축소 |
+| **EXP-09** | **ConvNeXt-Small (P3_light640)** | **640** | **Light Augmentation + 640 Native** | **Stratified 5-Fold, TTA-free (OOF/Test 일치)** | **0.994753** (Acc 99.5%) | **0.994299** 🎉 | `FINAL_HANDOFF` - **역대 최고 기록 달성 (99.43%)!** 스크래치↔도막 혼동 오류 단 3개로 축소 |
 
 ---
 
@@ -42,8 +42,8 @@
 - `convnext_small_384_oof.npy` (48 KB): 1,200장 전체 검증셋 소프트맥스 OOF 확률 행렬
 
 ### 2) 실행 및 제출 파일
-- `ANTIGRAVITY_FINAL_HANDOFF/code.ipynb` (279 KB): **[최종 배포본] P3_light640 5-Fold 초고해상도 완결 노트북**
-- `ANTIGRAVITY_FINAL_HANDOFF/ANTIGRAVITY_FINAL_HANDOFF.md` (3.6 KB): 최종 결정 사유, 5-Fold 결과, 19장 라벨 전이 분석서
+- `notebooks/01_champion_p3_light640.ipynb` (279 KB): **[최종 배포본] P3_light640 5-Fold 초고해상도 완결 노트북**
+- `docs/FINAL_HANDOFF.md` (3.6 KB): 최종 결정 사유, 5-Fold 결과, 19장 라벨 전이 분석서
 - `code.ipynb` (41.8 KB): 엘리스 플랫폼 제출 규격 자가완결형 주피터 노트북
 - `submission.csv` (24.0 KB): 1,000개 테스트 샘플 대상 무결점 최종 제출 파일 (SHA256: `b778a86...`)
 

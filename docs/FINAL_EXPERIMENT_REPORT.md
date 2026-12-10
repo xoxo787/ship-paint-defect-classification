@@ -128,8 +128,8 @@ flowchart TD
 
 ## 5. 최종 산출물 및 인벤토리 안내
 
-* **최종 배포 주피터 노트북**: [`ANTIGRAVITY_FINAL_HANDOFF/code.ipynb`](file:///c:/Users/xoxox/.gemini/antigravity/scratch/ship-paint-defect-classification/ANTIGRAVITY_FINAL_HANDOFF/code.ipynb) (279KB 자가완결본)
-* **최종 공식 제출 파일**: [`submission.csv`](file:///c:/Users/xoxox/.gemini/antigravity/scratch/ship-paint-defect-classification/submission.csv) (SHA256: `b778a86...`)
-* **최종 인수인계서**: [`ANTIGRAVITY_FINAL_HANDOFF/ANTIGRAVITY_FINAL_HANDOFF.md`](file:///c:/Users/xoxox/.gemini/antigravity/scratch/ship-paint-defect-classification/ANTIGRAVITY_FINAL_HANDOFF/ANTIGRAVITY_FINAL_HANDOFF.md)
-* **진단 분석 데이터셋**: [`FINAL DIAGNOSTIC SUMMARY/`](file:///c:/Users/xoxox/.gemini/antigravity/scratch/ship-paint-defect-classification/FINAL%20DIAGNOSTIC%20SUMMARY)
-* **전체 실험 레지스트리**: [`logs/EXPERIMENT_HISTORY.md`](file:///c:/Users/xoxox/.gemini/antigravity/scratch/ship-paint-defect-classification/logs/EXPERIMENT_HISTORY.md)
+* **최종 배포 주피터 노트북**: [`notebooks/01_champion_p3_light640.ipynb`](../notebooks/01_champion_p3_light640.ipynb) (279KB 자가완결본)
+* **최종 공식 제출 파일**: [`submission.csv`](../submission.csv) (SHA256: `b778a86...`)
+* **최종 인수인계서**: [`docs/FINAL_HANDOFF.md`](FINAL_HANDOFF.md)
+* **진단 분석 데이터셋**: `FINAL DIAGNOSTIC SUMMARY/` (저장소에는 포함하지 않음)
+* **전체 실험 레지스트리**: [`docs/EXPERIMENT_HISTORY.md`](EXPERIMENT_HISTORY.md)

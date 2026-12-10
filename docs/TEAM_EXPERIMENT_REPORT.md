@@ -91,9 +91,9 @@ flowchart LR
 
 | 구분 | 파일명 / 경로 | 설명 |
 | :--- | :--- | :--- |
-| **최종 배포본** | `ANTIGRAVITY_FINAL_HANDOFF/code.ipynb` | 640 해상도 기반 5-Fold 최종 챔피언 자가완결형 주피터 노트북 |
+| **최종 배포본** | `notebooks/01_champion_p3_light640.ipynb` | 640 해상도 기반 5-Fold 최종 챔피언 자가완결형 주피터 노트북 |
 | **최종 제출 답안** | `submission.csv` | 1,000개 테스트 샘플 최종 예측 파일 (SHA256: `b778a86...`) |
-| **인수인계서** | `ANTIGRAVITY_FINAL_HANDOFF/ANTIGRAVITY_FINAL_HANDOFF.md` | 모델 선정 상세 근거, 라벨 전이(19건) 내역서 |
-| **진단 산출물** | `FINAL DIAGNOSTIC SUMMARY/` | 하이브리드 블렌딩 가중치 그리드 및 샘플별 신뢰도 분석 CSV |
-| **실험 이력서** | `logs/EXPERIMENT_HISTORY.md` | EXP-01 ~ EXP-09 누적 실험 벤치마크 영구 보존 문서 |
+| **인수인계서** | `docs/FINAL_HANDOFF.md` | 모델 선정 상세 근거, 라벨 전이(19건) 내역서 |
+| **진단 산출물** | `FINAL DIAGNOSTIC SUMMARY/` | 하이브리드 블렌딩 가중치 그리드 및 샘플별 신뢰도 분석 CSV (저장소에는 포함하지 않음) |
+| **실험 이력서** | `docs/EXPERIMENT_HISTORY.md` | EXP-01 ~ EXP-09 누적 실험 벤치마크 영구 보존 문서 |
 | **학습 체크포인트** | `models/` | 384/640 해상도 각 Fold별 학습 완료 가중치 `.pt` 파일 |

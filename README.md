@@ -107,7 +107,7 @@ ship-paint-defect-classification/
 │   ├── FINAL_EXPERIMENT_REPORT_GITHUB.md # 전체 실험·진단·트러블슈팅 최종 기술 보고서
 │   ├── TEAM_EXPERIMENT_REPORT.md       # 팀 실험 종합 보고서
 │   ├── TROUBLESHOOTING_AND_LESSONS.md  # 핵심 문제 해결 내역
-│   └── ANTIGRAVITY_FINAL_HANDOFF.md    # 챔피언 모델 최종 핸드오프 문서
+│   └── FINAL_HANDOFF.md                # 챔피언 모델 최종 핸드오프 문서
 │
 ├── notebooks/                          # 실험 단계별 주피터 노트북
 │   ├── 01_champion_p3_light640.ipynb   # 0.9943 챔피언 전체 실행 노트북
