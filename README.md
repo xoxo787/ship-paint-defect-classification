@@ -6,7 +6,7 @@
 [![Elice Public Score](https://img.shields.io/badge/Elice%20Public%20Macro%20F1-0.9943-brightgreen.svg)]()
 [![Local OOF F1](https://img.shields.io/badge/5--Fold%20OOF%20Macro%20F1-0.9948-success.svg)]()
 
-> **엘리스 AI 경진대회 플랫폼 최고 기록 달성**  
+> **엘리스 AI 경진대회 플랫폼 최고 기록 달성 (제출 당시 기준)**  
 > **Public Macro F1: `0.994299` | 5-Fold OOF Macro F1: `0.994753` (Accuracy 99.50%) | 추론 속도: 2.9초 (1,000장)**
 
 ---
