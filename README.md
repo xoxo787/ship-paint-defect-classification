@@ -137,13 +137,16 @@ ship-paint-defect-classification/
 ## 🚀 7. 빠른 시작 (Quickstart)
 
 ```bash
-# 가상환경 생성 및 활성화
-python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
+# uv 설치: https://docs.astral.sh/uv/getting-started/installation/
+# uv.lock에 고정된 실험 당시 버전으로 .venv를 만들고 설치 (실험 환경: Python 3.10)
+uv sync --python 3.10
 
-# 패키지 설치
-pip install -r requirements.txt
+# 노트북 실행
+uv run jupyter notebook code.ipynb
 ```
+
+> PyTorch는 CUDA 12.1 빌드(`torch==2.5.1+cu121`)로 고정되어 있어 Linux(x86_64)와 Windows에서만 설치됩니다.  
+> uv 없이 `pip install -r requirements.txt`로도 설치할 수 있지만, 최소 버전만 지정되어 있어 결과가 실험과 다를 수 있습니다.
 
 > **의존성 버전 안내**: `uv.lock`의 패키지 버전은 실험 결과를 재현할 수 있도록 실험 당시 버전으로 고정되어 있습니다.  
 > 이 중 일부 오래된 버전에는 알려진 보안 권고가 있으며, GitHub에서 Dependabot 알림으로 표시됩니다.  
