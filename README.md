@@ -145,5 +145,9 @@ source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
+> **의존성 버전 안내**: `uv.lock`의 패키지 버전은 실험 결과를 재현할 수 있도록 실험 당시 버전으로 고정되어 있습니다.  
+> 이 중 일부 오래된 버전에는 알려진 보안 권고가 있으며, GitHub에서 Dependabot 알림으로 표시됩니다.  
+> 격리된 가상환경에서만 실행하고, 실험 재현 외의 용도로 코드를 재사용할 때는 패키지를 먼저 업그레이드하세요.
+
 ### 모델 재현 실행
 `code.ipynb`를 실행하면 데이터 탐색부터 Stratified 5-Fold 학습, OOF 검증 및 최종 `submission.csv` 생성이 단일 환경에서 완료됩니다.
